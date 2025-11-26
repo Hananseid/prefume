@@ -1,0 +1,144 @@
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(248, 243, 235);
+}
+
+.cointainer {
+  display: flex;
+  width: 600px;
+  height: 500px;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  margin-left: 25%;
+  background-color: white;
+  margin-top: 100px;
+  background-color: transparent;
+
+}
+
+.chanel {
+  width: 400px;
+  height: 530px;
+  display: inline-flex;
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+  overflow: hidden;
+
+
+}
+
+.para {
+  width: 400px;
+  height: 530px;
+  background-color: white;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 20px;
+  overflow: hidden;
+
+}
+
+.headp {
+  font-family: "Montserrat", sans-serif, "Fraunces";
+  font-weight: 600px;
+  margin: 30px;
+  margin-top: 40px;
+  color: hsl(228, 12%, 48%);
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin: 30px;
+  margin-top: 30px;
+  font-family: "Fraunces";
+  color: hsl(212, 21%, 14%);
+}
+
+p {
+  font-size: 14px;
+}
+
+.main {
+  font-size: 14px;
+  color: hsl(228, 12%, 48%);
+  margin: 30px;
+  line-height: 24px;
+  font-family: "Montserrat", sans-serif, "Fraunces";
+}
+
+.main-price {
+  font-size: 30px;
+  color: hsl(158, 33%, 34%);
+  display: inline;
+  font-family: "Montserrat", sans-serif, "Fraunce";
+}
+
+.co-price {
+  text-decoration: line-through;
+  font-size: 15px;
+  color: hsl(228, 12%, 48%);
+  display: inline-block;
+  font-family: "Montserrat", sans-serif, "Fraunce";
+}
+
+.cart-btn {
+  background-color: hsl(158, 30%, 39%);
+  padding: 15px 65px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-left: 4ch;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding-bottom: 10px;
+  font-weight: bold;
+}
+
+.cart {
+  width: 17px;
+  height: 17px;
+  margin-right: 10px;
+}
+
+@media (max-width: 600px) {
+  .cointainer {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+    margin: 50px auto;
+  }
+
+  .chanel {
+    width: 300px;
+    height: 500px;
+    border-radius: 0;
+  }
+
+  .para {
+    width: 300px;
+    height: 500px;
+    border-radius: 0;
+  }
+
+  .chanel {
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+  }
+
+  .para {
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+  }
+}
